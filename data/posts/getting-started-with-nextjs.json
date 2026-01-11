@@ -1,0 +1,921 @@
+{
+  "title": "Getting Started with Next.js 16 - Complete Guide",
+  "description": "A comprehensive guide to building fast, scalable web applications using Next.js 16 with App Router, Server Components, and modern best practices for production-ready development.",
+  "slug": "getting-started-with-nextjs",
+  "author": "John Doe",
+  "bannerImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&h=600&fit=crop&q=80",
+  "thumbnailImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300&fit=crop&q=80",
+  "tags": [
+    "nextjs",
+    "react",
+    "web-development",
+    "javascript",
+    "fullstack",
+    "app-router"
+  ],
+  "content": [
+    {
+      "id": "block-1",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What is Next.js?",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-2",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Next.js is a powerful React framework that enables you to build full-stack web applications with excellent performance and developer experience. With the new App Router and server components, you can build faster, more secure applications. It provides all the tools you need to make web apps with great UX, from hybrid static & server rendering, TypeScript support, smart bundling, route pre-fetching, and more.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-3",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The framework is built on top of React and provides additional features like file-based routing, API routes, and automatic code splitting. This makes it an ideal choice for building scalable applications, from simple blogs to complex enterprise applications.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "abc0510b-9de6-4b32-8f0c-42262e84375a",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Next.js is a powerful React framework that enables you to build full-stack web applications with excellent performance and developer experience. With the new App Router and server components, you can build faster, more secure applications. It provides all the tools you need to make web apps with great UX, from hybrid static & server rendering, TypeScript support, smart bundling, route pre-fetching, and more.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "44ddb26b-b648-4609-97c3-600136c34d58",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The framework is built on top of React and provides additional features like file-based routing, API routes, and automatic code splitting. This makes it an ideal choice for building scalable applications, from simple blogs to complex enterprise applications.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-4",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Why Choose Next.js?",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-5",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Exceptional performance with automatic code splitting and lazy loading",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-6",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Built-in SEO optimization with automatic meta tags and sitemap generation",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-7",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Server Components for secure backend operations without JavaScript bloat",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-8",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Full-stack capabilities with integrated API routes and middleware support",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "46b49f72-f173-4fa1-8cc7-c5681e0b124d",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    },
+    {
+      "id": "c582ec91-ed7f-4784-adee-e4980ec99e30",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Next.js is a powerful React framework that enables you to build full-stack web applications with excellent performance and developer experience. With the new App Router and server components, you can build faster, more secure applications. It provides all the tools you need to make web apps with great UX, from hybrid static & server rendering, TypeScript support, smart bundling, route pre-fetching, and more.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "353ca3ba-f15f-473a-931c-5504e46c46bc",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The framework is built on top of React and provides additional features like file-based routing, API routes, and automatic code splitting. This makes it an ideal choice for building scalable applications, from simple blogs to complex enterprise applications.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "1c84e1d7-ae01-4c97-a7e5-12d357f15460",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    },
+    {
+      "id": "block-9",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Key Features of Next.js 16",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-10",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "App Router with nested layouts for flexible page organization",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-11",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Server and Client Components for optimal rendering strategies",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-12",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Built-in API routes for backend functionality without separate servers",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-13",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Automatic static optimization and Incremental Static Regeneration (ISR)",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-14",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Built-in support for TypeScript, Tailwind CSS, and ESLint",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-15",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Installation and Setup",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-16",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Getting started with Next.js is incredibly simple. You'll need Node.js 18+ installed on your machine. Follow these steps to create your first Next.js application:",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-17",
+      "type": "codeBlock",
+      "props": {
+        "language": "typescript"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "npx create-next-app@latest my-awesome-app\ncd my-awesome-app\nnpm run dev",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-18",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The CLI will ask you a few questions about your project preferences. Choose according to your needs:",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-19",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "TypeScript support (highly recommended for larger projects)",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-20",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Tailwind CSS for styling (modern utility-first CSS framework)",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-21",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ESLint configuration (maintains code quality)",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-22",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Understanding the Project Structure",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-23",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Once your project is created, you'll see a structure like this:",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-24",
+      "type": "codeBlock",
+      "props": {
+        "language": "html"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "my-awesome-app/\n├── app/\n│   ├── layout.tsx\n│   ├── page.tsx\n│   └── globals.css\n├── public/\n├── package.json\n├── tsconfig.json\n└── next.config.js",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-25",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "app",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " folder contains your application routes. Each folder represents a route, and the ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "page.tsx",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " file is the main component that gets rendered for that route.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-26",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Creating Your First Page",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-27",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Let's create a simple about page. Create a new folder called ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "about",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " inside the app folder and create a ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "page.tsx",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " file:",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-28",
+      "type": "codeBlock",
+      "props": {
+        "language": "typescript"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "export default function About() {\n  return (\n    <main className=\"min-h-screen bg-white\">\n      <div className=\"max-w-4xl mx-auto px-4 py-16\">\n        <h1 className=\"text-4xl font-bold mb-6\">About Us</h1>\n        <p className=\"text-lg text-gray-600\">\n          Welcome to our Next.js application! This is a simple about page\n          built with modern web technologies.\n        </p>\n      </div>\n    </main>\n  );\n}",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-29",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Now you can navigate to ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "http://localhost:3000/about",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " and see your new page!",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-30",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Best Practices for Next.js Development",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-31",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Use Server Components by default for better performance and security",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-32",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Optimize images using the Next.js Image component",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-33",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Implement proper error handling and loading states",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-34",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Use environment variables for sensitive configuration",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-35",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Leverage TypeScript for type safety and better developer experience",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-36",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What's Next?",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-37",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Now that you understand the basics of Next.js, you're ready to explore more advanced topics like API routes, database integration, authentication, and deployment. The Next.js documentation is comprehensive and will guide you through every step of the journey.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "block-38",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Start building amazing web applications today with Next.js and join thousands of developers who are leveraging its powerful features to create the future of web development!",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "86260acf-f73b-4e1d-9d32-15addf95eeb8",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    },
+    {
+      "id": "1954c691-4803-4819-9a19-d944d24362e8",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Next.js is a powerful React framework that enables you to build full-stack web applications with excellent performance and developer experience. With the new App Router and server components, you can build faster, more secure applications. It provides all the tools you need to make web apps with great UX, from hybrid static & server rendering, TypeScript support, smart bundling, route pre-fetching, and more.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "1afb89c6-e73a-4df2-aac4-7af19cd26f86",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The framework is built on top of React and provides additional features like file-based routing, API routes, and automatic code splitting. This makes it an ideal choice for building scalable applications, from simple blogs to complex enterprise applications.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "a4226dc8-8752-4f06-a6e3-a83e0fd4eefe",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    }
+  ],
+  "likes": 156,
+  "comments": [
+    {
+      "id": "comment-1",
+      "author": "Sarah Smith",
+      "content": "This is exactly what I needed! Finally, a clear and comprehensive guide to Next.js. The step-by-step instructions are so easy to follow. Can't wait to apply these concepts to my project. Thank you!",
+      "createdAt": "2025-01-08T10:30:00.000Z"
+    },
+    {
+      "id": "comment-2",
+      "author": "Mike Johnson",
+      "content": "Great tutorial! I especially appreciated the best practices section. I've been using Next.js for a while but I learned some new things here. Looking forward to more advanced content on API routes and database integration.",
+      "createdAt": "2025-01-09T14:15:00.000Z"
+    },
+    {
+      "id": "comment-3",
+      "author": "Emma Wilson",
+      "content": "Perfect for beginners! This cleared up a lot of confusion I had about Server Components vs Client Components. The code examples are practical and easy to understand. Keep up the great work!",
+      "createdAt": "2025-01-10T09:45:00.000Z"
+    },
+    {
+      "id": "comment-4",
+      "author": "David Chen",
+      "content": "Really solid guide. I appreciate how you explained the project structure and routing system. Would love to see a follow-up post about deploying Next.js apps to production.",
+      "createdAt": "2025-01-10T16:20:00.000Z"
+    },
+    {
+      "id": "comment-5",
+      "author": "Alex Rodriguez",
+      "content": "Outstanding! This is probably the best Next.js introduction I've read. The explanations are clear, concise, and backed by practical examples. Shared this with my entire development team. Highly recommended!",
+      "createdAt": "2025-01-10T20:55:00.000Z"
+    },
+    {
+      "id": "ec3ee5ee-4742-4a9f-9769-9b5b1502a480",
+      "author": "Vinayaka OB",
+      "content": "Here is my comment ",
+      "createdAt": "2026-01-10T07:01:02.238Z"
+    }
+  ],
+  "createdAt": "2025-12-01T08:00:00.000Z",
+  "updatedAt": "2026-01-10T07:01:02.238Z"
+}

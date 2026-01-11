@@ -1,0 +1,1342 @@
+{
+  "title": "CSS Grid vs. Flexbox: Choosing the Right Tool",
+  "description": "For years, building complex layouts on the web was a frustrating mix of floats, absolute positioning, and messy hacks. Today, modern CSS provides us with two incredible powerful layout systems: Flexbox (Flexible Box Module) and CSS Grid.",
+  "slug": "css-grid-vs-flex",
+  "author": "Vinayaka OB",
+  "bannerImage": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1920&q=80",
+  "thumbnailImage": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+  "tags": [
+    "web development, coding setup, desk, macbook, technology, workspace, design, programming, minimalist office",
+    "web development, coding setup, desk, macbook,",
+    "web development, coding setup, desk, macbook, technology, workspace, desig",
+    "web development, coding setup, desk, macbook, technology, workspace, design, programmin",
+    "web development, coding setup, desk, macbook",
+    "web development, coding setup, desk, macbook, technology, workspace, design",
+    "web development, coding setup",
+    "web development, coding setup, desk",
+    "web development, coding setup, desk, macbook, technology, workspace,",
+    "web development, coding setup, desk,"
+  ],
+  "content": [
+    {
+      "id": "f34b57dd-7ccd-4c92-834f-ff320e3c83cf",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Here is a complete blog post example focused on Front-End development. It includes text, syntax-highlighted code blocks, a comparison table, and images inserted directly into the narrative flow.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "5bdc1ccb-7cfe-47a8-8dc3-5cc983ed2464",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Below the blog content, you will find the specific URLs and tags for the thumbnail and banner images.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "39dc9056-d2ee-400e-a1e1-e2c7ab82a80e",
+      "type": "divider",
+      "props": {},
+      "children": []
+    },
+    {
+      "id": "11a8984a-163d-491f-a620-1497e82683af",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 1,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "CSS Grid vs. Flexbox: Choosing the Right Tool",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "afa4749a-4753-4f36-9bda-bb1d05117574",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "By Frontend Focus",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " | ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "8 Minute Read",
+          "styles": {
+            "italic": true
+          }
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "8447185b-d4c2-47e4-8387-970dca53fb39",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "For years, building complex layouts on the web was a frustrating mix of floats, absolute positioning, and messy hacks. Today, modern CSS provides us with two incredible powerful layout systems: ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Flexbox",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " (Flexible Box Module) and ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "CSS Grid",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ".",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "24c07f39-e530-4e04-b090-6d0226d92160",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While they might seem similar at first glance, they were designed to solve different problems. The key to writing clean CSS is knowing which tool to reach for.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "eaff2bba-8f92-4d28-b234-a7eec27c3e1d",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1. Flexbox: The One-Dimensional Specialist",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "280b13ab-f9db-4c3c-b92e-a25ef831fed7",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Flexbox is designed for laying out items in a single dimension—either in a row OR a column. It is exceptional at distributing space between items and aligning them along a single axis. Think of it as a beaded necklace; you can arrange the beads tightly, space them out evenly, or push them all to one side.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "edba956c-e9ec-44c9-ae82-b29c371ee6d3",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you need to build a navigation bar, center elements vertically inside a button, or create a simple card row, Flexbox is usually the best choice.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "918b3a64-f703-412c-800f-d6424f26b538",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Caption: Flexbox excels at linear layouts, like navigation bars or sidebar alignment.",
+          "styles": {
+            "italic": true
+          }
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "1d9d26f7-f409-45e1-9ba0-80228374b30a",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Here is a basic example of centering items inside a container using Flexbox:",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "68dcc39d-f9ed-41b6-99b4-f8edfadb453f",
+      "type": "codeBlock",
+      "props": {
+        "language": "css"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": ".flex-container {\n  display: flex;\n  /* Defines the main axis (row or column) */\n  flex-direction: row; \n  /* Aligns items along the main axis (horizontal center) */\n  justify-content: center;\n  /* Aligns items along the cross axis (vertical center) */\n  align-items: center;\n  height: 200px;\n  background-color: #f0f0f0;\n}\n",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "e161f79d-7923-4580-a95c-12f07a676e4e",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2. CSS Grid: The Two-Dimensional Powerhouse",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "af849dbb-2b3d-4e61-b6d5-ca15d7d1b178",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While Flexbox handles rows ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "or",
+          "styles": {
+            "italic": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " columns, CSS Grid is designed to handle both rows ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "and",
+          "styles": {
+            "italic": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " columns simultaneously. It is the first true two-dimensional layout system for the web.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "de1eda83-0fba-483d-8f72-3ae29015bcb7",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Grid works from the \"container-in.\" You define a structure on the parent element (the grid tracks), and place child elements into the defined cells. It is perfect for defining overall page structures, complex photo galleries, or dashboard layouts where elements need to align both vertically and horizontally.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "539ebd7c-52fa-483c-8b0a-dd0bfd777d8e",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Caption: Like architecture, CSS Grid allows you to define rigid 2D structures for your content.",
+          "styles": {
+            "italic": true
+          }
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "0718a757-b763-42b2-9980-e55d93ed2bc1",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Here is how you might define a simple 3-column grid layout:",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "9ae75f57-7e4f-4076-b795-b32c9e12bfdc",
+      "type": "codeBlock",
+      "props": {
+        "language": "css"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": ".grid-container {\n  display: grid;\n  /* Create three columns of equal width */\n  grid-template-columns: repeat(3, 1fr);\n  /* Create gaps between rows and columns */\n  gap: 20px;\n  /* Define implicit row heights */\n  grid-auto-rows: minmax(100px, auto);\n}\n",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "08424c07-e676-4f11-a5da-3b86aee4191a",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Comparison: When to Use Which?",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "7c9f865d-a166-4f4b-a945-5138613d1628",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The most common mistake developers make is thinking they must choose one over the other. In reality, they work best together. You might use CSS Grid to lay out the main structure of your page (header, sidebar, main content, footer), and then use Flexbox for the navigation links ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "inside",
+          "styles": {
+            "italic": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " the header.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "96e3e287-b9de-4cd2-bb01-7ce72b723d0b",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Here is a quick reference table comparing their core strengths:",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "def0cf35-4659-4b39-8d04-5bfb44413e61",
+      "type": "table",
+      "props": {
+        "textColor": "default"
+      },
+      "content": {
+        "type": "tableContent",
+        "columnWidths": [
+          null,
+          null,
+          null
+        ],
+        "headerRows": 1,
+        "rows": [
+          {
+            "cells": [
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Feature",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Flexbox",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "CSS Grid",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Dimensionality",
+                    "styles": {
+                      "bold": true
+                    }
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "1D (Row OR Column)",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "2D (Rows AND Columns)",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Focus",
+                    "styles": {
+                      "bold": true
+                    }
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Content-first (items dictate layout)",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Layout-first (container dictates structure)",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Overlapping",
+                    "styles": {
+                      "bold": true
+                    }
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Difficult (requires negative margins)",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Easy (items can share cells/rows)",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Best Use Case",
+                    "styles": {
+                      "bold": true
+                    }
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Components, navigation, alignment.",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Full page layouts, complex galleries.",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "id": "1d8932c8-bef6-4b54-9cde-f8d4ccc5b33a",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Conclusion",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "3af8d777-020d-49ea-a05f-2b2ab15d8340",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Don't fight the tools. If you find yourself struggling with complex calculations in Flexbox to make a 2D layout work, switch to Grid. If you are over-engineering a simple row of buttons with Grid, switch to Flexbox. Mastering both is essential for any modern frontend developer.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "ee5257e0-e75a-4a34-9772-ca3c9d207829",
+      "type": "divider",
+      "props": {},
+      "children": []
+    },
+    {
+      "id": "b6f7a3da-938d-4001-b23b-e2413b1ec6fb",
+      "type": "divider",
+      "props": {},
+      "children": []
+    },
+    {
+      "id": "1c1f1e9f-c673-4efb-9899-d2e17be7a011",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 1,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Blog Assets",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "820c4f93-d681-4de5-8b07-646c9dc4669b",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Here are the requested assets for the blog post above. These use stable, verified Unsplash IDs.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "652e8091-9ccb-4704-9ac3-1750949f3120",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 3,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1. Banner Image (Wide Hero)",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "d557ae8f-5196-438f-b322-020bd66fb92c",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Subject:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " A clean, modern developer desk setup with a laptop and coffee.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "999caa88-b566-4087-9847-3072d1f15ce4",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "URL:",
+          "styles": {
+            "bold": true
+          }
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "6478347a-7ffe-4244-82e6-03fed1a51228",
+      "type": "codeBlock",
+      "props": {
+        "language": "text"
+      },
+      "content": [
+        {
+          "type": "link",
+          "href": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1920&q=80",
+          "content": [
+            {
+              "type": "text",
+              "text": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1920&q=80",
+              "styles": {}
+            }
+          ]
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "42e511b7-c76a-4346-bb80-e14da65c282d",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    },
+    {
+      "id": "765e1952-76bc-4ce9-839a-025b768dfe14",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    },
+    {
+      "id": "9cb38297-8e0f-4dc2-8eec-94334bb08b78",
+      "type": "image",
+      "props": {
+        "textAlignment": "center",
+        "backgroundColor": "default",
+        "name": "photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1920&q=80",
+        "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1920&q=80",
+        "caption": "",
+        "showPreview": true,
+        "previewWidth": 944
+      },
+      "children": []
+    },
+    {
+      "id": "2c851e78-153a-414a-89be-97fe5ee19ea5",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    },
+    {
+      "id": "e7a2a888-8842-4b68-b4ea-7c0b7f0b4824",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    },
+    {
+      "id": "564cbe49-6b3b-4458-835f-2f11d8815975",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Tags:\n",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": "Web Development",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Coding Setup",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Desk",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "MacBook",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Technology",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Workspace",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Design",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Programming",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Minimalist Office",
+          "styles": {
+            "code": true
+          }
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "65c208d4-3b73-4a1b-a050-0a9907153b47",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 3,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2. Thumbnail Image (Card/Preview)",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "e07276b7-ef5f-4dd4-8a36-15da403af7e6",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Subject:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " A close-up shot of a monitor displaying code in a dark-themed editor.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "32b7fef8-be4f-4a79-be99-78875299456a",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "URL:",
+          "styles": {
+            "bold": true
+          }
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "65c44112-1f5c-4ec5-932b-d923a90e33d4",
+      "type": "codeBlock",
+      "props": {
+        "language": "text"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80\n",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "db21eff5-eabe-40dd-870f-25d3d618be4e",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Tags:\n",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": "Code",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "CSS",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "HTML",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "JavaScript",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "React",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Developer",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Screen",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Syntax Highlighting",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Dark Mode",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Programming",
+          "styles": {
+            "code": true
+          }
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "b379558e-d325-48ec-a90d-336d87ed855d",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    }
+  ],
+  "likes": 0,
+  "comments": [],
+  "createdAt": "2026-01-10T13:46:46.776Z",
+  "updatedAt": "2026-01-10T13:46:46.776Z"
+}

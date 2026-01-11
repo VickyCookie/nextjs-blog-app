@@ -1,0 +1,949 @@
+{
+  "title": "Mastering Async/Await: Writing Cleaner JavaScript",
+  "description": "Asynchronous programming is the backbone of modern web development. Whether you are fetching data from an API or interacting with a database, understanding how to handle operations without blocking the main thread is crucial.",
+  "slug": "mastering-async-await-in-js",
+  "author": "Vinayaka OB",
+  "bannerImage": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1920&q=80",
+  "thumbnailImage": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+  "tags": [
+    "javascript",
+    "async",
+    "await",
+    "programming",
+    "react",
+    "code",
+    "web development",
+    "frontend",
+    "syntax highlighting",
+    "home"
+  ],
+  "content": [
+    {
+      "id": "2a56d08e-2150-4993-a2b6-0f964b836d97",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Here is a coding-focused blog post example titled ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "\"Mastering Async/Await in JavaScript.\"",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " It includes multiple code blocks (syntax highlighted) and a data comparison table to test your rich text editor's rendering capabilities.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "1dc7253c-fe55-4c2a-b89f-42bd20c7af00",
+      "type": "divider",
+      "props": {},
+      "children": []
+    },
+    {
+      "id": "11024415-4b97-44b9-aea1-9565eed69ef0",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 1,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Mastering Async/Await: Writing Cleaner JavaScript",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "2db28d40-bf41-4795-8f84-028499026b87",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "By Dev Team",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " | ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "6 Minute Read",
+          "styles": {
+            "italic": true
+          }
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "d988bac5-ebef-442a-8dc9-73b81842d2f1",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Asynchronous programming is the backbone of modern web development. Whether you are fetching data from an API or interacting with a database, understanding how to handle operations without blocking the main thread is crucial.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "43a5d6f4-9e3b-42b9-b5d1-c0e69088f842",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In this guide, we will explore why ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "async/await",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " has become the standard for handling promises in JavaScript, replacing the older \"callback hell\" approach.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "deafb1d0-9572-4012-a28e-d0ca636d6951",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Evolution of Async Patterns",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "135bfcb9-c921-4ff9-a971-2463e34598d7",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Before we dive into the code, let's look at how asynchronous handling has evolved over the years.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "955bf600-013e-40c0-beba-55881b98bad3",
+      "type": "table",
+      "props": {
+        "textColor": "default"
+      },
+      "content": {
+        "type": "tableContent",
+        "columnWidths": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "headerRows": 1,
+        "rows": [
+          {
+            "cells": [
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Pattern",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Era",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Key Characteristic",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Readability",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Callbacks",
+                    "styles": {
+                      "bold": true
+                    }
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "2010s",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Nested functions passed as arguments.",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Low (Pyramid of Doom)",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Promises",
+                    "styles": {
+                      "bold": true
+                    }
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "2015 (ES6)",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Chainable ",
+                    "styles": {}
+                  },
+                  {
+                    "type": "text",
+                    "text": ".then()",
+                    "styles": {
+                      "code": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " and ",
+                    "styles": {}
+                  },
+                  {
+                    "type": "text",
+                    "text": ".catch()",
+                    "styles": {
+                      "code": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " methods.",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Medium",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Async/Await",
+                    "styles": {
+                      "bold": true
+                    }
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "2017 (ES8)",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Syntactic sugar that looks synchronous.",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              },
+              {
+                "type": "tableCell",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "High",
+                    "styles": {}
+                  }
+                ],
+                "props": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "backgroundColor": "default",
+                  "textColor": "default",
+                  "textAlignment": "left"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "id": "bfed6463-d727-4b46-b609-c649bfba1094",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1. The Old Way: Promise Chaining",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "d5636106-9cfe-4b61-8eab-03c45718caaf",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Using raw Promises is definitely a step up from callbacks, but it can still get messy when you have dependent logic (e.g., needing the result of Request A to make Request B).",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "13e0b6bd-ee10-4071-a876-cf370669809f",
+      "type": "codeBlock",
+      "props": {
+        "language": "javascript"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "function getUserData(userId) {\n  return fetch(`https://api.example.com/users/${userId}`)\n    .then(response => response.json())\n    .then(user => {\n      return fetch(`https://api.example.com/posts/${user.id}`);\n    })\n    .then(response => response.json())\n    .then(posts => {\n      console.log('User Posts:', posts);\n    })\n    .catch(error => {\n      console.error('Error fetching data:', error);\n    });\n}\n",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "597a32fc-f536-49c9-b0c4-54118f2b3db1",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While functional, the indentation and error handling can become difficult to manage as the chain grows.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "cd72329d-462e-4a6c-b597-60bcfd85be91",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2. The Modern Way: Async/Await",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "795989ef-3734-4eb3-a2ed-465dc0fd1ab1",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "With ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "async/await",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ", we can write the same logic in a way that resembles synchronous code. It is easier to read, debug, and maintain.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "524e9722-d72f-48b5-9c81-82c948a14b35",
+      "type": "quote",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Note:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " Always remember to wrap your ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "await",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " calls in a ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "try/catch",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " block to handle errors gracefully, otherwise your application might crash silently.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "eebd0be1-1edc-4cfc-a5e0-577e08e08080",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Here is the refactored version of the code above:",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "2def52b3-d433-4dc3-a69b-b66a0e3bd75f",
+      "type": "codeBlock",
+      "props": {
+        "language": "javascript"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "async function getUserData(userId) {\n  try {\n    // 1. Fetch User\n    const userResponse = await fetch(`https://api.example.com/users/${userId}`);\n    const user = await userResponse.json();\n\n    // 2. Fetch Posts using the User ID\n    const postsResponse = await fetch(`https://api.example.com/posts/${user.id}`);\n    const posts = await postsResponse.json();\n\n    console.log('User Posts:', posts);\n    \n  } catch (error) {\n    console.error('Failed to fetch user data:', error);\n  }\n}\n",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "34559fb2-e432-42ee-9e51-a8fb1488c2f3",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 3,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Why This is Better",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "01ef10cc-fff0-4724-8145-4d2060585244",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Error Handling:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " You can use standard ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "try/catch",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " blocks instead of ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": ".catch()",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": ".",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "3a6b154f-b816-4013-934a-3300371d80a6",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Debugging:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " Breakpoints behave more predictably in ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "async",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " functions than in Promise chains.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "c29fe4a0-735d-473e-af61-2c1cfb5811e5",
+      "type": "bulletListItem",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Clarity:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " The flow of data is linear (top to bottom) rather than nested.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "395d6393-31c0-44c0-a772-a7b9ee5c4103",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 2,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Conclusion",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "6618cc70-8207-4fb7-a133-af21a1d2e88e",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While raw Promises have their place (especially for ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Promise.all",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": "), ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "async/await",
+          "styles": {
+            "code": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " should be your default for sequential asynchronous operations. It leads to cleaner codebases and happier developers.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "f7d80589-91dd-43a7-aac9-e79c6e7afcd6",
+      "type": "divider",
+      "props": {},
+      "children": []
+    },
+    {
+      "id": "1171fb39-44b8-4063-8ab4-a5f28b94892f",
+      "type": "heading",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left",
+        "level": 3,
+        "isToggleable": false
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Would you like a JSON version of this content to test your API response structure?",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "e727b084-0872-47cd-99bf-7fb087011cfe",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    }
+  ],
+  "likes": 0,
+  "comments": [],
+  "createdAt": "2026-01-10T13:31:24.177Z",
+  "updatedAt": "2026-01-10T13:36:35.524Z"
+}
